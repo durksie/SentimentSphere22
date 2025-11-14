@@ -1,0 +1,7 @@
+{
+  "name": "SentimentSphere",
+  "description": "An interactive dashboard for advanced sentiment analysis. This application uses the Gemini API to analyze text, extract keywords, and visualize sentiment data from user inputs or uploaded files.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
